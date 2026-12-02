@@ -1,0 +1,73 @@
+{
+  "edition": "editions/samples-7995ebb",
+  "files": {
+    "favicon.png": {
+      "size": 9624,
+      "sha256": "d60f222ed9bb0f52377810b4345e4817c81f90758c167af7084c0c3d3b51782c"
+    },
+    "LICENSE": {
+      "size": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    "publication.json": {
+      "size": 312,
+      "sha256": "67e2596d45f1101c171aea77111c33902376bb75bc2904121e6f357bf5b9246a"
+    },
+    "site-shell.css": {
+      "size": 10684,
+      "sha256": "d5d0ec8827a07644df4c1155bdbbad6100363699eaca3cc13fcd7a74a00fb69c"
+    },
+    "stories/editor-guide/backdrop.svg": {
+      "size": 683,
+      "sha256": "63447a814d1101cb2a66e186d2182f4dbc1535da0713f092050eeb1228db789c"
+    },
+    "stories/editor-guide/dsl4-artifacts.lock.json": {
+      "size": 2024,
+      "sha256": "cc56fda711fb41298873b2b87c214f4c04ee4fe9eca5619f257bd6999daab46c"
+    },
+    "stories/editor-guide/editor-guide-01-4.0.sb3": {
+      "size": 1462620,
+      "sha256": "f1dcf535f117481ffcc545f37f988282a5347811520bf004393e307165622ac9"
+    },
+    "stories/editor-guide/editor-guide-02-4.0.sb3": {
+      "size": 1462203,
+      "sha256": "a71d5b3aa70a9ab466147fc46b6411fd5dcf79afe05b52e96ef4b06cca53f7c9"
+    },
+    "stories/editor-guide/guide.svg": {
+      "size": 757,
+      "sha256": "65672e26cd74148d756a92a7288ab6c37b99034c11dd5dc84cdc77a74ded1fba"
+    },
+    "stories/editor-guide/index.html": {
+      "size": 5158,
+      "sha256": "dc2011821ae16e54c418faa00d2047ebf77122d3ce94ea7e34b76128b524fa0d"
+    },
+    "stories/editor-guide/lesson-01.k4.yml": {
+      "size": 2100,
+      "sha256": "85515dd63e898273dc2705e925bb5f461de889a79afcd5dbe5221813af4f0046"
+    },
+    "stories/editor-guide/lesson-02.k4.yml": {
+      "size": 1944,
+      "sha256": "6939e0a6450530035d58ce25d8fc5ffadf0ead1db491f3ddeff3abf2b8d4b958"
+    },
+    "stories/editor-guide/LICENSES.md": {
+      "size": 465,
+      "sha256": "88227c7457116a29a89eaae7469ba8e2ae3c1c5b268bd7e7c4d4e2c78c625803"
+    },
+    "stories/editor-guide/next-a.svg": {
+      "size": 130,
+      "sha256": "7cbeacd1a0ed3fd9d95e46afd1a7fb7fa47ebadd02095ecdcfd13b9b86bd4f4a"
+    },
+    "stories/editor-guide/next-b.svg": {
+      "size": 130,
+      "sha256": "826b0cf1aa3d07eac2aed52f9a1f748c5471a2b2554b3a94f8dbf3f94346178b"
+    },
+    "stories/editor-guide/practice.svg": {
+      "size": 446,
+      "sha256": "426f4a24a4d9badb192be6c9fe76d1437c50876cf3f3225f1fb9f811b9525cf7"
+    },
+    "stories/editor-guide/README.md": {
+      "size": 3587,
+      "sha256": "79b7a9074aa8a527fd566178ea7db1d0c48399c8be112c5a11ef3758e6a5bcbe"
+    }
+  }
+}
