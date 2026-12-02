@@ -1,0 +1,73 @@
+{
+  "edition": "editions/samples-d316974",
+  "files": {
+    "LICENSE": {
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "size": 16726
+    },
+    "favicon.png": {
+      "sha256": "d60f222ed9bb0f52377810b4345e4817c81f90758c167af7084c0c3d3b51782c",
+      "size": 9624
+    },
+    "publication.json": {
+      "sha256": "1d32e402e2aa894ce86a6b1c57c4b3262b1de2e2d4c5129ebfce7157e44c4e6f",
+      "size": 312
+    },
+    "site-shell.css": {
+      "sha256": "d5d0ec8827a07644df4c1155bdbbad6100363699eaca3cc13fcd7a74a00fb69c",
+      "size": 10684
+    },
+    "stories/editor-guide/LICENSES.md": {
+      "sha256": "88227c7457116a29a89eaae7469ba8e2ae3c1c5b268bd7e7c4d4e2c78c625803",
+      "size": 465
+    },
+    "stories/editor-guide/README.md": {
+      "sha256": "79b7a9074aa8a527fd566178ea7db1d0c48399c8be112c5a11ef3758e6a5bcbe",
+      "size": 3587
+    },
+    "stories/editor-guide/backdrop.svg": {
+      "sha256": "63447a814d1101cb2a66e186d2182f4dbc1535da0713f092050eeb1228db789c",
+      "size": 683
+    },
+    "stories/editor-guide/dsl4-artifacts.lock.json": {
+      "sha256": "4bc767117b14d62d5b4c121d83733826e70efc5a3d4f685f48054f0eb89223ac",
+      "size": 2024
+    },
+    "stories/editor-guide/editor-guide-01-4.0.sb3": {
+      "sha256": "9ab446e0be4bf7276fbac18171977bc936ac97d2dc8aa51b34b92d5930dc11db",
+      "size": 1462623
+    },
+    "stories/editor-guide/editor-guide-02-4.0.sb3": {
+      "sha256": "88f43ef5ee6c8aef9b309576b6c98e03ccdef679081e00ad806c0d7d3234c59a",
+      "size": 1462203
+    },
+    "stories/editor-guide/guide.svg": {
+      "sha256": "65672e26cd74148d756a92a7288ab6c37b99034c11dd5dc84cdc77a74ded1fba",
+      "size": 757
+    },
+    "stories/editor-guide/index.html": {
+      "sha256": "00ac8015e8955f07585157c8aa1f399ac806682b9458aba1abf0814c27dfac2d",
+      "size": 5158
+    },
+    "stories/editor-guide/lesson-01.k4.yml": {
+      "sha256": "85515dd63e898273dc2705e925bb5f461de889a79afcd5dbe5221813af4f0046",
+      "size": 2100
+    },
+    "stories/editor-guide/lesson-02.k4.yml": {
+      "sha256": "6939e0a6450530035d58ce25d8fc5ffadf0ead1db491f3ddeff3abf2b8d4b958",
+      "size": 1944
+    },
+    "stories/editor-guide/next-a.svg": {
+      "sha256": "7cbeacd1a0ed3fd9d95e46afd1a7fb7fa47ebadd02095ecdcfd13b9b86bd4f4a",
+      "size": 130
+    },
+    "stories/editor-guide/next-b.svg": {
+      "sha256": "826b0cf1aa3d07eac2aed52f9a1f748c5471a2b2554b3a94f8dbf3f94346178b",
+      "size": 130
+    },
+    "stories/editor-guide/practice.svg": {
+      "sha256": "426f4a24a4d9badb192be6c9fe76d1437c50876cf3f3225f1fb9f811b9525cf7",
+      "size": 446
+    }
+  }
+}
