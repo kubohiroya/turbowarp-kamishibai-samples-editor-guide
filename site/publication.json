@@ -1,7 +1,9 @@
 {
   "title": "エディター教材",
   "story": "editor-guide",
-  "edition": "editions/samples-7995ebb",
-  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-editor-guide/editions/samples-7995ebb/stories/editor-guide/",
-  "samplesSourceCommit": "7995ebb3076bc4fd56af0029bf374ebe0055f5e2"
+  "edition": "editions/app-4.0.74-38eeae8",
+  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-editor-guide/editions/app-4.0.74-38eeae8/stories/editor-guide/",
+  "samplesSourceCommit": "7995ebb3076bc4fd56af0029bf374ebe0055f5e2",
+  "appVersion": "4.0.74",
+  "workSourceCommit": "38eeae8a33f0fd7ac5d80f25312b7b1759c144ea"
 }
