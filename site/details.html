@@ -18,7 +18,7 @@
     code { overflow-wrap: anywhere; }
     .local-nav { margin-bottom: 24px; }
     .work-meta { display: grid; gap: .5rem; margin-block: .75rem; }
-    .work-meta div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: .35rem 1rem; }
+    .work-meta div { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: .35rem 1rem; }
     .work-meta dt { color: var(--muted); font-weight: 700; }
     .work-meta dd { margin: 0; overflow-wrap: anywhere; }
     .artifact-group { margin-block: 18px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
@@ -116,13 +116,12 @@
   <section aria-labelledby="work-info">
     <h2 id="work-info">作品情報</h2>
     <dl class="work-meta">
-      <div><dt>作者</dt><dd>Hiroya Kubo</dd></div>
-      <div><dt>著作権者</dt><dd>Hiroya Kubo</dd></div>
+      <div><dt>著作権者(ライセンス)</dt><dd>Hiroya Kubo (<a href="https://www.mozilla.org/MPL/2.0/">MPL-2.0</a>)</dd></div>
+      <div><dt>素材データの著作権者・ライセンス</dt><dd>背景・ガイド役・ほしの画像は Hiroya Kubo (<a href="{{storyPath}}LICENSES.md">MPL-2.0</a>)。</dd></div>
       <div><dt>更新日</dt><dd><time datetime="2026-12-01">2026年12月1日</time></dd></div>
       <div><dt>対応DSL</dt><dd>4.0</dd></div>
       <div><dt>掲載区分</dt><dd>公式サンプル</dd></div>
       <div><dt>掲載形態</dt><dd>当サイトで配布</dd></div>
-      <div><dt>ライセンス・利用条件</dt><dd><a href="{{storyPath}}LICENSES.md">MPL-2.0</a></dd></div>
     </dl>
   </section>
   <section aria-labelledby="work-distribution">
