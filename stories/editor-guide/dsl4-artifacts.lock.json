@@ -2,28 +2,28 @@
   "formatVersion": 1,
   "runtime": {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.74",
-    "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49",
-    "basePath": "app-base/kamishibai-4.0.74.sb3",
-    "baseSourceIdentity": "sha256:f9a7a40bf83cfde66b962938bf5d53880d7c4dc202a8fdcaac1369ca185f28e4",
-    "baseSize": 1646118,
-    "baseSha256": "47bf3fbecedb5f160c407c52286fc625564d7efa75d90014b83a044e56bc9f5c"
+    "version": "4.0.86",
+    "commit": "ae3378e73393cee309b3a1debf1188b993609dac",
+    "basePath": "app-base/kamishibai-4.0.86.sb3",
+    "baseSourceIdentity": "sha256:3710f6a885743b5df0b3ecf1bca2b695e809f406d28e62591b8ec96fa2bb7322",
+    "baseSize": 1756439,
+    "baseSha256": "318cc7b53ae3134b767fe4d0d6f7f7c0a1435f662aa89fd553a36b7f6b94a8bd"
   },
   "builder": {
     "package": "@kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.74",
-    "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49"
+    "version": "4.0.86",
+    "commit": "ae3378e73393cee309b3a1debf1188b993609dac"
   },
   "sources": [
     {
       "path": "lesson-01.k4.yml",
-      "size": 2100,
-      "sha256": "85515dd63e898273dc2705e925bb5f461de889a79afcd5dbe5221813af4f0046"
+      "size": 2308,
+      "sha256": "6d51674cb9a4b813dfd66159ab12da0409cb4195bfcf2030411f6f978af6eef6"
     },
     {
       "path": "lesson-02.k4.yml",
-      "size": 1944,
-      "sha256": "6939e0a6450530035d58ce25d8fc5ffadf0ead1db491f3ddeff3abf2b8d4b958"
+      "size": 2152,
+      "sha256": "f7976af7ca14757b6df73799b788b8763aa8a2c963e0c03df4c13e66a4791161"
     },
     {
       "path": "guide.svg",
@@ -54,13 +54,13 @@
   "outputs": {
     "lesson-01": {
       "path": "editor-guide-01-4.0.sb3",
-      "size": 1465653,
-      "sha256": "827e506d80ea3cbffae72dd767b21d81a74fa73a565863ec3a06ab7de06a409d"
+      "size": 1570452,
+      "sha256": "be57fdbf3d9f94fcfaa55b6bcb004dbd53a8925d3c493f568b2a0ad2c7eb2d85"
     },
     "lesson-02": {
       "path": "editor-guide-02-4.0.sb3",
-      "size": 1465246,
-      "sha256": "3a7d86bb9374eb1a1c3f81f9e0638fc3794de552cdd9465c881fc526a5daaf6f"
+      "size": 1570014,
+      "sha256": "4262737b83bc5319430f1227bb8600061232b10ef4de32010103e43a9913df91"
     }
   }
 }
