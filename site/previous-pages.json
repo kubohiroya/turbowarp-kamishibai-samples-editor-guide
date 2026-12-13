@@ -16,5 +16,11 @@
     "ref": "legacy/pages-app-4.0.74-38eeae8",
     "commit": "540918d75b4c41a71f62347c76af65d6b3ba9993",
     "edition": "editions/app-4.0.74-38eeae8"
+  },
+  {
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide.git",
+    "ref": "legacy/pages-app-4.0.86-70df474",
+    "commit": "2eafa09e2cbb9096db63ed1b493d6549fa354d4b",
+    "edition": "editions/app-4.0.86-70df474"
   }
 ]
