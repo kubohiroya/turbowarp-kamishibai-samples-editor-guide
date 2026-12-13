@@ -1,27 +1,27 @@
 {
   "formatVersion": 1,
-  "repository": "kubohiroya/turbowarp-kamishibai-samples",
+  "repository": "kubohiroya/turbowarp-kamishibai-samples-editor-guide",
   "files": [
     {
       "path": "stories/editor-guide/editor-guide-01-4.0.sb3",
-      "size": 1570452,
-      "sha256": "be57fdbf3d9f94fcfaa55b6bcb004dbd53a8925d3c493f568b2a0ad2c7eb2d85",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/sb3-20261211-9293a13d/editor-guide-01-4.0.sb3",
+      "size": 1584200,
+      "sha256": "cad44f3c1f363d6e33373c8157faeb250195ceb346b19ff8abd32d823a4c97ee",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/sb3-20261213-dac22af2/editor-guide-01-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-        "version": "4.0.86",
-        "commit": "ae3378e73393cee309b3a1debf1188b993609dac"
+        "version": "4.0.88",
+        "commit": "1e8ff47310dc2a336443c3a3c6b0507a8994ace1"
       }
     },
     {
       "path": "stories/editor-guide/editor-guide-02-4.0.sb3",
-      "size": 1570014,
-      "sha256": "4262737b83bc5319430f1227bb8600061232b10ef4de32010103e43a9913df91",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/sb3-20261211-9293a13d/editor-guide-02-4.0.sb3",
+      "size": 1583749,
+      "sha256": "bf707abed9a10d6c8709148f1f12c2572c00af2e984b1f2527870b772d5cea18",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/sb3-20261213-dac22af2/editor-guide-02-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-        "version": "4.0.86",
-        "commit": "ae3378e73393cee309b3a1debf1188b993609dac"
+        "version": "4.0.88",
+        "commit": "1e8ff47310dc2a336443c3a3c6b0507a8994ace1"
       }
     }
   ]
