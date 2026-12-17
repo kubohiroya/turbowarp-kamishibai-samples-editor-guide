@@ -3,30 +3,60 @@
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide.git",
     "ref": "legacy/pages-samples-d316974",
     "commit": "933801d01f7419ece0962a47b38362b3ecc94b1a",
-    "edition": "editions/samples-d316974"
+    "edition": "editions/samples-d316974",
+    "archive": {
+      "name": "pages-samples-d316974.zip",
+      "size": 2946667,
+      "sha256": "84e577ce8c7d2000fe33e3bc2a8d2f01bd6bc14e7cb089551b832cfb7e7a3363",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/pages-20261217-3ce6a14a/pages-samples-d316974.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide.git",
     "ref": "legacy/pages-samples-7995ebb",
     "commit": "e2082bd61bb92540b851191c63826e36699a61a0",
-    "edition": "editions/samples-7995ebb"
+    "edition": "editions/samples-7995ebb",
+    "archive": {
+      "name": "pages-samples-7995ebb.zip",
+      "size": 2946695,
+      "sha256": "b971e105108d66b679ed67c95d06b29fbc6dfdd89127c50273df9c429035a4fd",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/pages-20261217-3ce6a14a/pages-samples-7995ebb.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide.git",
     "ref": "legacy/pages-app-4.0.74-38eeae8",
     "commit": "540918d75b4c41a71f62347c76af65d6b3ba9993",
-    "edition": "editions/app-4.0.74-38eeae8"
+    "edition": "editions/app-4.0.74-38eeae8",
+    "archive": {
+      "name": "pages-app-4.0.74-38eeae8.zip",
+      "size": 2952786,
+      "sha256": "76f8fd9412f70fba043d37c2e8df1b239160dad02e48eaafdbd4322fca902c3b",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/pages-20261217-3ce6a14a/pages-app-4.0.74-38eeae8.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide.git",
     "ref": "legacy/pages-app-4.0.86-70df474",
     "commit": "2eafa09e2cbb9096db63ed1b493d6549fa354d4b",
-    "edition": "editions/app-4.0.86-70df474"
+    "edition": "editions/app-4.0.86-70df474",
+    "archive": {
+      "name": "pages-app-4.0.86-70df474.zip",
+      "size": 3162312,
+      "sha256": "d63723b8386b4646e847be482bde8c97e933b212bb14943777355d96693cb442",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/pages-20261217-3ce6a14a/pages-app-4.0.86-70df474.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide.git",
     "ref": "legacy/pages-app-4.0.88-3da28e1",
     "commit": "d5b3ed12e1c18ead3baae09e025b8aa69a3bae44",
-    "edition": "editions/app-4.0.88-3da28e1"
+    "edition": "editions/app-4.0.88-3da28e1",
+    "archive": {
+      "name": "pages-app-4.0.88-3da28e1.zip",
+      "size": 3190087,
+      "sha256": "c11e5f7eaa95ae09f4a7598928e1f66a3b021eb5711309156d7b5973f0f3f872",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-editor-guide/releases/download/pages-20261217-3ce6a14a/pages-app-4.0.88-3da28e1.zip"
+    }
   }
 ]
